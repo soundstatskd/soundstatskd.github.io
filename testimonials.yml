@@ -1,0 +1,22 @@
+# One entry per testimonial, in the client's own words. Tags control which pages show it:
+# grants, manuscripts, ongoing, students, home
+# Set "featured: true" to show it on the home page and Services overview.
+
+- quote: "Working with Dr. Katherine Davis, the neutral third-party data verifier for our facility's annual outcomes reports for the past 2 years, was an exceptional experience. While she brings elite, PhD-level biostatistical expertise to the table, what truly sets Dr. Davis apart is her approach. She is consistently kind, patient, and deeply respectful. Even though I have a background in statistics, her depth of knowledge is unmatched, and she always communicates as a true collaborator. Her guidance gave our team complete confidence in our data without ever feeling intimidating, and I look forward to many more years of her expert consultation. I highly recommend Dr. Katherine Davis to anyone looking for world-class data verification delivered with unmatched professionalism."
+  name: "Dr. Antoinette Giedzinska"
+  role: "Vice President of Quality & Outcomes"
+  org: "Sandstone Care"
+  tags: [ongoing, home]
+  featured: true
+
+- quote: "Katie was absolutely wonderful to work with. As an independent market researcher, I needed help verifying a research study I was launching and looked to Katie for guidance on the setup. I was highly impressed by her level of rigor and attention to detail. Her independent audit was instrumental in ensuring the credibility of our study, and I highly recommend her services."
+  name: "Lauren Cline"
+  role: "Independent Market Researcher"
+  org: "SweetNote"
+  tags: [manuscripts, home]
+  featured: true
+  links:
+    - label: "Preregistration (OSF)"
+      url: "https://osf.io/yq9te/overview"
+    - label: "Full manuscript (SSRN)"
+      url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7609039"

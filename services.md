@@ -1,39 +1,35 @@
 ---
 layout: page
 title: Services
-subtitle: Statistical Consulting
+subtitle: Biostatistics for health research, from proposal to publication
 ---
 
-Sound Statistics, LLC is a professional consultancy based in Seattle, Washington offering in person and remote support with study design and methods for statistically valid research and outcomes reporting.
+Sound Statistics, LLC is a statistical consultancy based in Seattle, Washington. I work with nonprofit and academic health researchers, both in person and remotely. I have a PhD in Biostatistics from the University of Washington and over a decade of experience in clinical and outcomes research, including eight years as Principal Biostatistician at a clinical trials coordinating center.
 
-Current offerings include:
-- Grant Preparation 
-- Study Design
-- Choosing Statistical Methods
-- Sample Size Determination
-- Data Analysis, including Secondary Data Analysis
-- Data Monitoring Plans
-- Manuscript Collaboration
-- Independent Verification of Results
-- Technical Writing / Reports / Abstracts
-- Independent Statistician on Interim Monitoring Committee
+## How I can help
 
-Submit a request for a complementary consultation:
+| | Best for | Starting at |
+|---|---|---|
+| **[Grant Proposals](/grants)** | Power analysis, statistical analysis plans, and approach sections for NIH, PCORI, and foundation applications | $800 |
+| **[Manuscripts & Publications](/manuscripts)** | Analysis, results, pre-submission review, and responses to reviewers | $600 |
+| **[Ongoing & Fractional Support](/ongoing-support)** | Organizations that need a statistician on call, or a funded consultant on a grant | $1,500 / month |
+| **[Graduate Students](/students)** | Methods guidance and coaching for theses and dissertations | $200 |
 
-<form
-  action="https://formspree.io/f/xwpgbaea"
-  method="POST"
->
-  <label>
-    Email address:
-    <input type="email" name="email">
-  </label>
-  <br />
-  <label>
-    Request summary:
-    <textarea name="message"></textarea>
-  </label>
-    <br />
-  <!-- your other form fields go here -->
-  <button type="submit">Submit</button>
-</form>
+Most work is offered as **fixed-price packages**, so you know the cost up front. Work outside a package is billed at **$200/hour**, with a 4-hour minimum.
+
+## Also available
+
+- Data and safety monitoring plans
+- Serving as an independent statistician on a data monitoring committee
+- Secondary data analysis
+- Program evaluation support
+- Independent verification of outcomes reports
+- Technical reports and abstracts
+
+{% include testimonials.html featured=true %}
+
+## Getting started
+
+Every project begins with a **free 30-minute consultation** to understand your goals, timeline, and data. You'll then receive a written proposal with scope, deliverables, and a fixed price.
+
+[Request a free consultation](/contact){: .btn .btn-primary}
