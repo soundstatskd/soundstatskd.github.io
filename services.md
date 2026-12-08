@@ -11,11 +11,11 @@ Sound Statistics, LLC is a statistical consultancy based in Seattle, Washington.
 | | Best for | Starting at |
 |---|---|---|
 | **[Grant Proposals](/grants)** | Power analysis, statistical analysis plans, and approach sections for NIH, PCORI, and foundation applications | $800 |
-| **[Manuscripts & Publications](/manuscripts)** | Analysis, results, pre-submission review, and responses to reviewers | $600 |
+| **[Manuscripts & Publications](/manuscripts)** | Analysis, results, pre-submission review, and responses to reviewers | $800 |
 | **[Ongoing & Fractional Support](/ongoing-support)** | Organizations that need a statistician on call, or a funded consultant on a grant | $1,500 / month |
 | **[Graduate Students](/students)** | Methods guidance and coaching for theses and dissertations | $200 |
 
-Most work is offered as **fixed-price packages**, so you know the cost up front. Work outside a package is billed at **$200/hour**, with a 4-hour minimum.
+Most work is offered as **fixed-price packages**, so you know the cost up front. Work outside a package is billed at **$200/hour**, with a 4-hour minimum ($800). Graduate student options are priced separately.
 
 ## Also available
 

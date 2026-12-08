@@ -20,7 +20,7 @@ subtitle: Analyses and write-ups that hold up to peer review
 - Reproducible, documented code (R or SAS) and output
 - Two rounds of revisions
 
-### Reviewer Response: from $600
+### Reviewer Response: from $800
 - Responses to statistical comments from reviewers or editors
 - Additional or sensitivity analyses as requested, billed separately if extensive
 
