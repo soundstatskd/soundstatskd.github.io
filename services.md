@@ -1,16 +1,16 @@
 ---
 layout: page
 title: Services
-subtitle: Biostatistics for health research, from proposal to publication
+subtitle: Biostatistics from study design to publication
 ---
 
-Sound Statistics, LLC is a statistical consultancy based in Seattle, Washington. I work with nonprofit and academic health researchers, both in person and remotely. I have a PhD in Biostatistics from the University of Washington and over a decade of experience in clinical and outcomes research, including eight years as Principal Biostatistician at a clinical trials coordinating center.
+Sound Statistics, LLC is a statistical consultancy based in Seattle, Washington. I work with academic and nonprofit researchers as well as biotech, pharmaceutical, and other industry clients, both in person and remotely. I have a PhD in Biostatistics from the University of Washington and over a decade of experience in clinical and outcomes research, including eight years as Principal Biostatistician at a clinical trials coordinating center.
 
 ## How I can help
 
 | | Best for | Starting at |
 |---|---|---|
-| **[Grant Proposals](/grants)** | Power analysis, statistical analysis plans, and approach sections for NIH, PCORI, and foundation applications | $800 |
+| **[Grant Proposals](/grants)** | Power analysis, statistical analysis plans, and approach sections for NIH, SBIR/STTR, PCORI, and foundation applications | $800 |
 | **[Manuscripts & Publications](/manuscripts)** | Analysis, results, pre-submission review, and responses to reviewers | $800 |
 | **[Ongoing & Fractional Support](/ongoing-support)** | Organizations that need a statistician on call, or a funded consultant on a grant | $1,500 / month |
 | **[Graduate Students](/students)** | Methods guidance and coaching for theses and dissertations | $200 |
@@ -19,11 +19,13 @@ Most work is offered as **fixed-price packages**, so you know the cost up front.
 
 ## Also available
 
+- Clinical trial design and statistical analysis plans
 - Data and safety monitoring plans
 - Serving as an independent statistician on a data monitoring committee
 - Secondary data analysis
 - Program evaluation support
 - Independent verification of outcomes reports
+- Survey and market research analysis, including discrete choice conjoint
 - Technical reports and abstracts
 
 {% include testimonials.html featured=true %}
