@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Sound Statistics
-subtitle: Biostatistics for nonprofit and academic health research
+subtitle: Biostatistics for health research, life sciences, and industry
 ---
 
-I'm Katherine Davis, PhD, a biostatistician based in Seattle. I help health researchers design studies that answer their questions, analyze their data rigorously, and report results that hold up to reviewers, funders, and the public.
+I'm Katherine Davis, PhD, a biostatistician based in Seattle. I help researchers in academia, nonprofits, biotech, pharma, and industry design studies that answer their questions, analyze their data rigorously, and report results that hold up to reviewers, funders, regulators, and the public.
 
 [Request a free consultation](/contact){: .btn .btn-primary} [See services & pricing](/services){: .btn .btn-outline-primary}
 
