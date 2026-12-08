@@ -2,6 +2,8 @@
 layout: page
 title: About Me
 subtitle: Katherine Davis
+share-title: "Katherine Davis, PhD, Biostatistician"
+share-description: "Katherine Davis holds a PhD in Biostatistics from the University of Washington and was Principal Biostatistician at the CFF-TDN Coordinating Center, Seattle Children's."
 ---
 
 ![Katherine Photo](./assets/img/katherine1.jpg){: .mx-auto.d-block :}

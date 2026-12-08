@@ -2,6 +2,8 @@
 layout: page
 title: Services
 subtitle: Biostatistics from study design to publication
+share-title: "Biostatistics Consulting Services and Pricing"
+share-description: "Fixed-price biostatistics packages for grant proposals, manuscripts, fractional statistician support, and graduate students. Seattle-based, working with clients nationwide."
 ---
 
 Sound Statistics, LLC is a statistical consultancy based in Seattle, Washington. I work with academic and nonprofit researchers as well as biotech, pharmaceutical, and other industry clients, both in person and remotely. I have a PhD in Biostatistics from the University of Washington and over a decade of experience in clinical and outcomes research, including eight years as Principal Biostatistician at a clinical trials coordinating center.

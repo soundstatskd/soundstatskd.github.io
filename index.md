@@ -2,6 +2,8 @@
 layout: page
 title: Sound Statistics
 subtitle: Biostatistics for health research, life sciences, and industry
+share-title: "Biostatistics Consulting in Seattle and Remote"
+share-description: "Independent biostatistician Katherine Davis, PhD, helps academic, nonprofit, biotech, and pharma researchers with study design, grant proposals, analysis, and publications."
 ---
 
 I'm Katherine Davis, PhD, a biostatistician based in Seattle. I help researchers in academia, nonprofits, biotech, pharma, and other industries design studies that answer their questions, analyze their data rigorously, and report results that hold up to reviewers, funders, regulators, and the public.

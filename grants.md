@@ -2,6 +2,8 @@
 layout: page
 title: Grant Proposals
 subtitle: A strong statistical approach, ready before your deadline
+share-title: "Biostatistician for Grant Proposals (NIH, SBIR, PCORI)"
+share-description: "Power and sample size calculations, statistical analysis plans, and approach sections for NIH, SBIR/STTR, PCORI, and foundation grant applications."
 ---
 
 Reviewers look closely at the statistical approach. I help you design a study that answers your aims and can be defended to reviewers, and I give you text you can paste straight into your application.

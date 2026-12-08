@@ -2,6 +2,8 @@
 layout: page
 title: Graduate Students
 subtitle: Statistical guidance for theses and dissertations
+share-title: "Statistics Help for Dissertations and Theses"
+share-description: "Statistical consulting and coaching for graduate students: methods plan review, analysis guidance, and defense preparation."
 ---
 
 I help graduate students understand their methods, make sound analysis choices, and explain their results with confidence.

@@ -2,6 +2,8 @@
 layout: page
 title: Manuscripts & Publications
 subtitle: Analyses and write-ups that hold up to peer review
+share-title: "Statistical Analysis and Review for Manuscripts"
+share-description: "Biostatistical analysis, publication-ready tables, pre-submission statistical review, reviewer responses, and independent verification of results."
 ---
 
 ## Packages

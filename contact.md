@@ -2,6 +2,8 @@
 layout: page
 title: Contact
 subtitle: Request a complimentary consultation
+share-title: "Contact a Biostatistician"
+share-description: "Request a free 30-minute consultation with Sound Statistics, LLC, a biostatistics consultancy based in Seattle, Washington."
 ---
 
 Tell me a little about your project: the type of support you need, your timeline or deadline, and the funder or journal, if you know it. I'll reply within two business days to schedule a free 30-minute consultation.

@@ -2,6 +2,8 @@
 layout: page
 title: Ongoing & Fractional Support
 subtitle: A statistician on your team, without a full-time hire
+share-title: "Fractional Biostatistician and Outcomes Report Verification"
+share-description: "Part-time and retainer biostatistics support, independent verification of outcomes reports, and data monitoring committee statisticians."
 ---
 
 For research organizations with several studies under way, an ongoing arrangement is simpler and less expensive than starting a new contract for every question.
