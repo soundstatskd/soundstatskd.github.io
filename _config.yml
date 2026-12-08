@@ -23,7 +23,13 @@ author: Katherine Davis
 
 navbar-links:
   About: "aboutme"
-  Services: "services"
+  Services:
+    - Overview & Pricing: "services"
+    - Grant Proposals: "grants"
+    - Manuscripts & Publications: "manuscripts"
+    - Ongoing & Fractional Support: "ongoing-support"
+    - Graduate Students: "students"
+  Contact: "contact"
   Resources:
     - What is statistical consulting: "https://community.amstat.org/cnsl/forclients/expect-content"
 #  Collaborators:
